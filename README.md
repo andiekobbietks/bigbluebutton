@@ -2,10 +2,12 @@
 
 This fork is kept by `andiekobbietks` as a reference copy for CleanBite prototype planning.
 
-Planned role in that work:
-- Reference the open-source BigBlueButton server and API behaviour when planning a future video meeting integration for an Odoo-based demo workflow.
-- Keep any CleanBite-specific integration code in a separate private addons repository, not in this upstream fork.
-- Use synthetic data only in demos. No live patient data.
+Planned role in this orchestration:
+- This repo is the BigBlueButton open-source video meeting platform (server, web client, APIs). It is not an Odoo addon.
+- Named BigBlueButton parts relevant to the demo plan: web meeting room/client, API (create/join/end meeting), checksum/shared secret authentication, moderator/attendee roles, and recordings/playback.
+- In the CleanBite demo, Odoo handles waitlist, CRM, booking and calendar. Odoo Discuss is the first video option. BigBlueButton is the optional separate video service if needed later.
+- If used, an Odoo BBB connector addon (chosen by Odoo version/licence) would call the BigBlueButton API; that integration code belongs in `andiekobbietks/cleanbite-odoo-addons`, not in this upstream fork.
+- Synthetic data only in demos. No live patient data.
 
 Upstream source and licence remain BigBlueButton's (LGPL-3.0).
 BigBlueButton
