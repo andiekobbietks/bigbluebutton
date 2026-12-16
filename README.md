@@ -1,3 +1,13 @@
+## CleanBite fork note
+
+This fork is kept by `andiekobbietks` as a reference copy for CleanBite prototype planning.
+
+Planned role in that work:
+- Reference the open-source BigBlueButton server and API behaviour when planning a future video meeting integration for an Odoo-based demo workflow.
+- Keep any CleanBite-specific integration code in a separate private addons repository, not in this upstream fork.
+- Use synthetic data only in demos. No live patient data.
+
+Upstream source and licence remain BigBlueButton's (LGPL-3.0).
 BigBlueButton
 =============
 BigBlueButton is an open-source virtual classroom designed to help teachers teach and learners learn.  
